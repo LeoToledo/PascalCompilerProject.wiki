@@ -16,6 +16,6 @@ Será gerado um arquivo na mesma pasta do projeto contendo a análise léxica e 
 
 
 ### **Autores:**
-Leandro Giusti Mugnaini - [Github](https://github.com/leandromugnaini)
-Leonardo V. O. Toledo - [Github](https://github.com/LeoToledo)
-Matheus Borges Kamla - [Github](https://github.com/MatheusBorgesKamla)
+- Leandro Giusti Mugnaini - [Github](https://github.com/leandromugnaini)
+- Leonardo V. O. Toledo - [Github](https://github.com/LeoToledo)
+- Matheus Borges Kamla - [Github](https://github.com/MatheusBorgesKamla)
